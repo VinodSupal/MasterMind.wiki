@@ -1,1 +1,1 @@
-Welcome to the MasterMind wiki!
+# Welcome to the MasterMind wiki!
